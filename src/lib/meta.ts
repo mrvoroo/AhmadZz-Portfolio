@@ -14,7 +14,7 @@ export const metadata = (l: Lang): Metadata => {
     ...base,
     metadataBase: new URL(site),
     alternates: { canonical: l === 'ar' ? '/' : '/en/', languages: { ar: '/', en: '/en/', 'x-default': '/' } },
-    openGraph: { title: t.title, description: t.description, type: 'profile', locale: l === 'ar' ? 'ar_SA' : 'en_US', images: [{ url: '/og.jpg', width: 1200, height: 630 }] },
+    openGraph: { title: t.title, description: t.description, type: 'profile', url: l === 'ar' ? '/' : '/en/', locale: l === 'ar' ? 'ar_SA' : 'en_US', images: [{ url: '/preview.jpg', width: 1200, height: 630, alt: t.title }] },
     twitter: { card: 'summary_large_image' },
   };
 };
