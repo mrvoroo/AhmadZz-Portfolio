@@ -26,7 +26,7 @@ export const defaults: Content = {
   facts: [
     { value: '5', text_ar: 'أنظمة أودو اتسلمت كاملة', text_en: 'Odoo systems delivered end to end', show: true },
     { value: '14', text_ar: 'حساب عميل اتدرب معايا تقريبًا', text_en: 'client accounts trained, roughly', show: true },
-    { value: '15', text_ar: 'طفل على منصة المنتهى، بيستخدموها كل يوم', text_en: 'children on Muntaha, using it every day', show: true },
+    { value: '10', text_ar: 'أطفال بيستخدموا منصة المنتهى بانتظام، من 15 مسجلين فعلًا', text_en: 'children use Muntaha regularly, out of 15 registered', show: true },
   ],
   about: [
     { title_ar: 'الخبرة', title_en: 'Experience', text_ar: 'استشاري أنظمة موارد في أديفكس، شريك أودو الرسمي: 11 شهر.\nتدريب أوراكل لسلاسل الإمداد: مشتريات، ومخزون، وتكاليف، وطلبات.\nمتدرب تقنية معلومات في شركة الجيل.', text_en: 'ERP functional consultant at Adevx, an official Odoo partner: 11 months.\nOracle Fusion supply chain training: procurement, inventory, costing and orders.\nIT co-op trainee at AlJeel Company.', show: true },

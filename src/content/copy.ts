@@ -77,7 +77,7 @@ const ar = {
         o('أغيّر نص الجملة', 'الشكل اتصلح، والعطل لسه شغال.', 'تحديث في دقايق، والشكوى تهدى يوم.', 'الإشعار لسه مش عارف هو بيقول إيه. هتستبدل جملة عامة بجملة عامة تانية.', 'المستخدم مضايق من الجملة، ولا من إن الإشعار مش بيفيده؟'),
         o('أطلب من الأهل يسجلوا تاني', 'رميت المشكلة على المستخدم.', 'ممكن يشتغل فورًا عند اللي هينفذ.', 'جزء من الأهالي مش هيعمل كده، والعطل هيرجع مع أول تسجيل خروج.', 'كام خطوة بطلبها من الناس عشان أداري غلطة عندي؟'),
         o('أدور على السبب الأصلي', 'أبطأ في الأول، وبيقفل الموضوع.', 'تصلّح العطل مرة واحدة لكل الأجهزة.', 'وقت تحقيق من غير نتيجة ظاهرة، ولازم تطمّن الناس لحد ما تخلص.', 'العطل ظهر عند الكل مرة واحدة، فالسبب عندنا مش عندهم.')] },
-      { kind: 'text', title: 'النتيجة', text: '15 طفل و4 معلمات، واستخدام يومي من الأطفال.' }] },
+      { kind: 'text', title: 'النتيجة', text: '10 أطفال بيستخدموا المنصة بانتظام من 15 مسجلين فعلًا، ومعاهم 4 معلمات.' }] },
     { id: 'crm', hook: 'الميزة اللي خلصت، وقفلتها', steps: [
       { kind: 'about', title: 'المشروع إيه؟', features: ['كل العملاء المحتملين في مكان واحد', 'تذكير بالمتابعة في ميعادها', 'رسايل وردود جاهزة لكل مرحلة', 'صفحة حجز، والعميل يختار ميعاده'] },
       { kind: 'text', title: 'المشكلة', text: 'متابعة العملاء المحتملين كانت محتاجة نظام واحد، من غير ما نزعجهم.' },
@@ -165,7 +165,7 @@ const en: Copy = {
         o('Reword the sentence', 'It looks fixed, and the fault is still running.', 'An update in minutes, and a quiet day.', 'The notification still doesn’t know what to say. You swap one generic line for another.', 'Are users annoyed by the wording, or by notifications that don’t help them?'),
         o('Ask parents to sign in again', 'You handed the problem to the user.', 'It may work right away for those who do it.', 'Some parents won’t, and the fault returns at the next sign-out.', 'How many steps am I asking of people to cover my own mistake?'),
         o('Look for the root cause', 'Slower at first, and it closes the matter.', 'You fix it once, for every device.', 'Investigation time with nothing to show, while you keep people reassured.', 'It hit everyone at once, so the cause was on our side, not theirs.')] },
-      { kind: 'text', title: 'The result', text: '15 children and 4 teachers, with children using it daily.' }] },
+      { kind: 'text', title: 'The result', text: '10 of the 15 registered children use it regularly, with 4 teachers.' }] },
     { id: 'crm', hook: 'The feature I finished, then switched off', steps: [
       { kind: 'about', title: 'What is it?', features: ['Every lead in one place', 'Follow-up reminders at the right time', 'Ready messages and replies for each stage', 'A booking page where clients pick their time'] },
       { kind: 'text', title: 'The problem', text: 'Following up with leads needed one system, without bothering them.' },
